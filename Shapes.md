@@ -18,7 +18,8 @@ A function to draw it on location (x, y)
 ```C++
 void draw();
 ```
-in this function, we use OpenGL library to draw a single point.</br>
+in this function, we use OpenGL library to draw a single point.
+
 A function to reset the coordinate
 ```C++
 void reset(int x, int y);
