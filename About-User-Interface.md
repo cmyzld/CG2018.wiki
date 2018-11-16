@@ -8,3 +8,9 @@ ToolBar extends from QToolBar class, it creates and adds three QAction objects:
     this->addAction(m_Circle);
     this->addAction(m_Oval);
 ```
+Then, use connect function to connect a signal(event) and a slot(actually a function to handle this event):
+```C++
+    connect(m_Line, SIGNAL(triggered()), this, SLOT(onLineClicked()));
+    connect(m_Circle, SIGNAL(triggered()), this, SLOT(onCircleClicked()));
+    connect(m_Oval, SIGNAL(triggered()), this, SLOT(onOvalClicked()));
+```
