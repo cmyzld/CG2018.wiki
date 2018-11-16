@@ -27,7 +27,7 @@ Whenever need to redraw some objects, call
 And draw a pixel as following
 ```C++
   glBegin(GL_POINTS);
-  glColor3f(0.0, 0.0, 0.0);
+  glColor3f(0.0, 0.0, 0.0);  //black color
   glVertex2i(x, y);
   glEnd();
 ```
