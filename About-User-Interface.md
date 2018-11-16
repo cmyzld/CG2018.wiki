@@ -8,3 +8,4 @@ Then, use connect function to connect a signal(event) and a slot(actually a func
 ```C++
     connect(m_Line, SIGNAL(triggered()), this, SLOT(onLineClicked()));
 ```
+Then, when we push m_Line action in the toolBar, it will trigger a triggered() signal, then onLineClicked() function will be executed next.
