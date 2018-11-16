@@ -13,3 +13,4 @@ Then, when we push m_Line action in the toolBar, it will trigger a *triggered()*
 
 ---
 #### 2. PaintWidget
+This class inherits from QOpenGLWidget class, it represent the area we draw all our objects.</br>
