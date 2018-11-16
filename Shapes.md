@@ -14,8 +14,7 @@ getters for x and y
 int getX();
 int getY();
 ```
-A function to draw it on location (x, y) (in this function, we use OpenGL library to draw a single point.
-)
+A function to draw it on location (x, y), in this function, we use OpenGL library to draw a single point.
 ```C++
 void draw();
 ```
